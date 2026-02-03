@@ -1,7 +1,7 @@
 /******************************************************************************
- * Họ và tên: [ĐIỀN TÊN TẠI ĐÂY]
- * MSSV:      [ĐIỀN MSSV TẠI ĐÂY]
- * Lớp:       [ĐIỀN LỚP TẠI ĐÂY]
+ * Họ và tên: [Nguyễn Phúc Nhân]
+ * MSSV:      [PS47835]
+ * Lớp:       [Cs21301]
  *****************************************************************************/
 
 //  BÀI 3: XÂY DỰNG HÀM HOÁN VỊ 
@@ -10,14 +10,34 @@
 //  Hướng dẫn thực hiện: 
 //  Xây dựng hàm hoán vị sử dụng con trỏ và gọi hàm theo tham chiếu 
 
+// Xây dựng 1 hàm hoán vị 2 giá trị a và b
+/*Tên hàm : hoanVi
+ Công việc : Hoán đổi giá trị của a cho b và b cho a
+ Đầu vào : 2 số a và b
+ Đầu ra : không có
+*/
 #include <stdio.h>
 
-//Tạo hàm 
+void hoanVi(float *a, float *b)
+{
+    float temp;
+    temp = *a;
+    *a = *b; 
+    *b = temp;
+}   
 
-int main() {
+int main()
+{
+    float so1, so2;
+    // Nhập số thứ nhất
+    printf("Nhập số thứ 1");
+    scanf("%f", &so1);
+    // Nhập số thứ 2
+    printf("Nhập số thứ 2");
+    scanf("%f", &so2);
 
-    // //Gọi hàm trong hàm main 
-    
-    return 0;
+    hoanVi(&so1, &so2);
+    printf("Số thứ 1 sau khi hoán vị : %.1f",so1);
+    printf("Số thứ 2 sau khi hoán vị : %.1f",so2);
 }
 
